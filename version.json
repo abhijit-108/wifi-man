@@ -1,10 +1,10 @@
 {
   "latestVersionCode": 6,
-  "latestVersionName": "6.0.1",
+  "latestVersionName": "6.0.2",
   "apkUrl": "https://github.com/abhijit-108/wifi-man/raw/refs/heads/main/app-debug.apk",
-  "releaseDate": "2026-10-31",
+  "releaseDate": "2026-11-28",
   "changelog": [
-    "ios"
+    "Optimized with Hydrogen "
   ],
   "mandatory": false
 }
