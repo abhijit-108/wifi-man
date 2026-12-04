@@ -1,3 +1,11 @@
+## v6.0.5 - December 4, 2026
+
+**New Features & Improvements**
+- Redesigned the device card live speed indicator into a bordered, chip-like telemetry pill (`12.dp` rounded corners, subtle hairline divider, cyan/purple active-state tinting)
+- Updated live speed formatting to show `KB/s` (kilobytes/sec) below `1 Mb/s` and `Mb/s` (megabits/sec) at or above `1 Mb/s`
+
+---
+
 ## v6.0.4 - December 4, 2026
 
 **New Features & Improvements**
