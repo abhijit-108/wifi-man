@@ -1,3 +1,22 @@
+## v6.0.4 - December 4, 2026
+
+**New Features & Improvements**
+- Redesigned Changelog and App Info dialogs into a compact, centered iOS-style floating card (`88%` width max `420dp` × `62%` height max `500dp`) with refined typography
+- Fixed Light Mode text contrast in Changelog and App Info HTML views (`#1E293B` body, `#0284C7` / `#059669` / `#7C3AED` headings)
+- Replaced **Reupdate** with **Resync GitHub** below App Info in both `MainActivity` and `SmbExplorerActivity` sidebars to directly download and install the latest `app-debug.apk` from GitHub without version-check gating
+
+---
+
+## v6.0.3 - December 4, 2026
+
+**New Features & Improvements**
+- Disabled screen timeout across all app activities (`FLAG_KEEP_SCREEN_ON`) while the app is in the foreground
+- Redesigned Light Mode ("Clean Daylight Cyber" palette: `#F4F6FB` canvas, `#FFFFFF` cards, `#7C3AED` violet, `#0284C7` sky cyan, `#059669` emerald)
+- Enabled automatic Light/Dark mode switching based on the device's system theme (`MODE_NIGHT_FOLLOW_SYSTEM` and `isSystemInDarkTheme()`)
+- Updated all XML themes, drawables, dialogs, splash screen, terminal/logs, and Jetpack Compose screens (`WifiDashboardScreen`, `DashboardScreen`, `SmbExplorerActivity`, `DevServerActivity`) for adaptive Day/Night contrast
+
+---
+
 ## v5.3.1 - July 27, 2026
 
 **New Features & Improvements**

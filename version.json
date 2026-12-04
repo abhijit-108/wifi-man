@@ -1,10 +1,12 @@
 {
   "latestVersionCode": 6,
-  "latestVersionName": "6.0.2",
+  "latestVersionName": "6.0.4",
   "apkUrl": "https://github.com/abhijit-108/wifi-man/raw/refs/heads/main/app-debug.apk",
-  "releaseDate": "2026-11-28",
+  "releaseDate": "2026-12-04",
   "changelog": [
-    "Optimized with Hydrogen "
+    "Redesigned Changelog and App Info dialogs into a compact, centered iOS-style floating card",
+    "Fixed Light Mode text contrast in Changelog and App Info HTML views",
+    "Replaced Reupdate with Resync GitHub in sidebars to directly download and install the latest GitHub APK"
   ],
   "mandatory": false
 }
